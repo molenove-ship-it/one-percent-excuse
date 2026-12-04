@@ -7,10 +7,12 @@ input, no network, no randomness.
 import os
 
 # One original line, written from scratch for this competition.
-# The twist: the laptop blames the user - it had one percent and a
-# dream, while the user had eight hours and a charger and still
-# let it come to this. A complete joke on its own, no setup needed.
-ENTRY = "You had eight hours and a charger. I had one percent and a dream."
+# The twist: the laptop blames the user - it had one percent, a
+# dream and no backup plan, while the user had eight hours and a
+# charger and still let it come to this. A complete joke on its
+# own, no setup needed. Revised 2026-12-04: the "no backup plan"
+# kicker lands the indictment harder than the bare "dream" ending.
+ENTRY = "You had eight hours and a charger. I had one percent, a dream, and no backup plan."
 
 
 def main() -> None:
